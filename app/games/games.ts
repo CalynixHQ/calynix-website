@@ -17,6 +17,7 @@ export type Game = {
   privacyUrl?: string;
   termsUrl?: string;
   supportUrl?: string;
+  championsUrl?: string;
   accent?: string;
 };
 
@@ -179,6 +180,7 @@ export const games: Game[] = [
     ],
     privacyUrl: "/arena-maxima/privacy",
     supportUrl: "/arena-maxima/support",
+    championsUrl: "/arena-maxima",
     accent: "#C8873A",
   },
 ];

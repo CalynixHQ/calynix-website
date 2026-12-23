@@ -161,6 +161,21 @@ export default async function GameDetail({
         </section>
       )}
 
+      {game.championsUrl && (
+        <section className="container-page pb-4">
+          <h2 className="text-2xl font-semibold mb-4">Hall of Champions</h2>
+          <p className="text-foreground/70">
+            See who has won the Games of Glory.{" "}
+            <Link
+              href={game.championsUrl}
+              className="underline hover:no-underline"
+            >
+              Open the Hall of Champions
+            </Link>
+          </p>
+        </section>
+      )}
+
       <section className="container-page py-12 border-t border-foreground/10">
         <p className="text-foreground/70">
           Press and partnership enquiries:{" "}
