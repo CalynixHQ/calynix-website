@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Champions from "./Champions";
+import Hall from "./Hall";
 
 export const metadata = {
   title: "Arena Maxima: Hall of Champions — Calynix",
@@ -27,7 +27,7 @@ export default function ArenaMaximaHall() {
           monthly champions and a champion of Rome every week.
         </p>
 
-        <Champions />
+        <Hall />
 
         <p className="mt-12 text-sm text-foreground/60">
           Only the gladiator name and ludus name that players choose are shown
