@@ -158,6 +158,29 @@ export const games: Game[] = [
     status: "Coming soon",
     screenshots: [],
   },
+  {
+    slug: "arena-maxima",
+    name: "Arena Maxima: Champion of Rome",
+    tagline: "Learn the fighter, then win the crowd.",
+    href: "/games/arena-maxima",
+    icon: "/games/arena-maxima/icon.webp",
+    summary: "Duel as a gladiator from slave to champion of Rome, then climb the online league town by town.",
+    description: [
+      "Arena Maxima is a one-on-one gladiator duel game. Your home is taken, your name is taken, and the sand is the only way back. Train your fighter, read your opponent, and win the crowd: block, strike, dodge and finish.",
+      "Play a full career from age 18 to 38 offline, or enter the Games of Glory, the online league that climbs from your town to the city to the Arena Maxima in Rome. Medals and honours stack on every gladiator\u2019s page. Offline play sends nothing. The game has no ads and no tracking.",
+    ],
+    platform: "iPhone",
+    status: "Coming soon to the App Store",
+    screenshots: [
+      { src: "/games/arena-maxima/01-menu.webp", alt: "Arena Maxima main menu" },
+      { src: "/games/arena-maxima/02-map.webp", alt: "The map of Italia with towns and cities" },
+      { src: "/games/arena-maxima/03-fight.webp", alt: "A gladiator duel in the arena" },
+      { src: "/games/arena-maxima/04-rankings.webp", alt: "Rankings of the ludi" },
+    ],
+    privacyUrl: "/arena-maxima/privacy",
+    supportUrl: "/arena-maxima/support",
+    accent: "#C8873A",
+  },
 ];
 
 export function getGame(slug: string): Game | undefined {
